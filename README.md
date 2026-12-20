@@ -22,8 +22,8 @@ I'm a technically-driven **Project Manager** with a foundation in **Industrial E
 My goal: evolve from PM into **Tech Lead** — combining management discipline with hands-on technical leadership.
 
 ```yaml
-role:        IT Project Manager 
-focus:       AI integration · API design · ERP & systems integration · scalable delivery
+role:        Technical Project Manager
+focus:       AI integration · API design · ERP & systems integration
 working_on:  prompt engineering pipelines & data-driven product workflows
 learning:    system architecture · backend engineering · cloud infra
 languages:   Spanish (native) · English (fluent) · Arabic (intermediate)
@@ -127,8 +127,8 @@ languages:   Spanish (native) · English (fluent) · Arabic (intermediate)
 ### 📈 GitHub at a glance
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=najemnabhan01&show_icons=true&theme=github_dark&hide_border=true&count_private=true&card_width=480" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=najemnabhan01&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
