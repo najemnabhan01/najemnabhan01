@@ -61,7 +61,6 @@ languages:   Spanish (native) · English (fluent) · Arabic (intermediate)
 
 **Technical**
 - 🤖 AI & automation integration
-- 🧠 Prompt engineering for production use cases
 - 🔌 API design & third-party integrations
 - 🏗️ ERP implementation & business process automation
 - ☁️ AWS fundamentals (CloudFront, S3, Cognito)
