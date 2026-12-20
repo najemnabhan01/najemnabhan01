@@ -124,18 +124,6 @@ languages:   Spanish (native) · English (fluent) · Arabic (intermediate)
 
 ---
 
-### 📈 GitHub at a glance
-
-<p align="center">
-  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=najemnabhan01&theme=github-dark-blue&hide_border=true" alt="Streak" />
-</p>
-
----
-
 ### 🧪 What I'm building
 
 - **Client products** — agile delivery of AI-integrated solutions across industries
