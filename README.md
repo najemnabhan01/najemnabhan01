@@ -148,12 +148,10 @@ languages:   Spanish (native) · English (fluent) · Arabic (intermediate)
 
 ### 🧪 What I'm building
 
-Most of my work lives in private client repos. On the side, I build my own tools with Claude Code:
-
-- **Job-search automation** — a Next.js app on Vercel that finds remote PM roles daily, prepares applications and logs them to Google Sheets & ClickUp
-- **Meeting recorder & transcriber** — PWA + Chrome extension, bilingual ES/EN
-- **Apple & Google Wallet loyalty cards** — digital stamp cards for small businesses
-- **macOS notch toolbar** — clipboard, music and quick actions in the MacBook notch
+- **ERPs for textile companies** — inventory, orders and invoicing in one place, with AI that reconciles supplier invoices against packing lists and a WhatsApp ordering channel
+- **Software for agencies** — internal platforms to plan, track and deliver client work, so founders know where every project stands
+- **Websites & landing pages for Colombian SMBs** — built to sell, not just to look good: online bookings and B2B catalogs
+- **Local operations, integrated** — payments with Wompi & Bold, accounting sync with Siigo, WhatsApp Business, Google Calendar and Apple/Google Wallet loyalty cards
 
 > *Curious to collaborate?* Open to chats about **AI in product**, **agile in real life**, or **engineering leadership in LATAM**.
 
