@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Najem Nabhan</h1>
 
 <p align="center">
-  <strong>Industrial Engineer · Technical Project Manager · AI & Business Alignment</strong>
+  <strong>Technical Project Manager · Software Delivery & Stakeholder Management · Industrial Engineer</strong>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=Bridging+business+strategy+with+technical+execution;Agile+%26+Scrum+%7C+AI+Integration+%7C+API+Design;On+the+road+from+Project+Manager+to+Tech+Lead" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=Bridging+business+strategy+with+technical+execution;Agile+%26+Scrum+%7C+ERP+%7C+AI+Integration+%7C+APIs;Available+for+remote+roles+%E2%80%94+starting+immediately" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -17,17 +17,28 @@
 
 ### 🧭 About me
 
-I'm a technically-driven **Project Manager** with a foundation in **Industrial Engineering**, **Agile methodologies**, and **AI-powered solutions**. I lead cross-functional teams to ship products where business strategy and technical execution actually meet — no hand-offs, no broken telephone.
+I'm a **Technical Project Manager** with an **Industrial Engineering** background. I've coordinated SaaS, ERP and mobile projects for clients in the **US, Canada, Costa Rica and Colombia**, translating business requirements into clear priorities, Agile workflows and delivery plans.
 
-My goal: evolve from PM into **Tech Lead** — combining management discipline with hands-on technical leadership.
+What sets me apart is that I understand both sides of a project: I work hands-on with developers, QA and stakeholders to simplify complex requirements, remove blockers and keep delivery moving — no hand-offs, no broken telephone.
 
 ```yaml
-role:        Technical Project Manager
-focus:       AI integration · API design · ERP & systems integration
-working_on:  prompt engineering pipelines & data-driven product workflows
-learning:    system architecture · backend engineering · cloud infra
-languages:   Spanish (native) · English (fluent) · Arabic (intermediate)
+role:       Technical Project Manager
+status:     Open to full-time remote roles — available immediately
+focus:      Agile delivery · ERP (Odoo) · AI & API integrations
+based_in:   Barranquilla, Colombia (UTC-5)
+languages:  Spanish (native) · English (fluent) · Arabic (intermediate)
 ```
+
+---
+
+### 🏆 Selected results
+
+- 🥇 **Category Winner — Build with Gemini XPRIZE (Google), 2026.** Small Business Services category, USD 50K prize; Top 100 out of 26,449 teams. PM of a 4-person AI startup team.
+- ⚙️ **82% operational digitalization in 3 months** — Odoo ERP implementation for an industrial distributor, 8 business areas delivered in Phase 1.
+- ⏱️ **Payroll processing cut from 8 hours to 5 minutes (–99%)** — automated a multi-level commission system for a US field-service company with 27 active technicians.
+- 📄 **Quote turnaround from 5–8 days to 2–3 hours (–95%)** — custom Odoo quoting engine with 100 templates and 6 quoting modalities.
+- 🚀 **B2B engagement platform delivered 3 weeks ahead of schedule** for a fixed UEFA Champions League launch, reaching 2,428 users.
+- 📅 **Beauty studio moved 100% online** — booking platform now handling 600 bookings/month.
 
 ---
 
@@ -124,12 +135,25 @@ languages:   Spanish (native) · English (fluent) · Arabic (intermediate)
 
 ---
 
+### 🎓 Education & certifications
+
+- **B.S. Industrial Engineering** — Universidad Simón Bolívar (2025)
+- Professional Scrum Course — Platzi
+- PMP Certification Exam Prep (35 PDU) — Udemy
+- Project Management Specialist
+- AWS CloudFront & S3 — Coursera
+- Prompt Engineering · Finance (Universidad de los Andes) · Shopify
+
+---
+
 ### 🧪 What I'm building
 
-- **Client products** — agile delivery of AI-integrated solutions across industries
-- **ERP & billing integrations** — connecting operational systems with accounting and messaging layers
-- **Prompt engineering tooling** — repeatable patterns for automation & internal workflows
-- **Personal experiments** — exploring audio, full-stack, and AI side projects
+Most of my work lives in private client repos. On the side, I build my own tools with Claude Code:
+
+- **Job-search automation** — a Next.js app on Vercel that finds remote PM roles daily, prepares applications and logs them to Google Sheets & ClickUp
+- **Meeting recorder & transcriber** — PWA + Chrome extension, bilingual ES/EN
+- **Apple & Google Wallet loyalty cards** — digital stamp cards for small businesses
+- **macOS notch toolbar** — clipboard, music and quick actions in the MacBook notch
 
 > *Curious to collaborate?* Open to chats about **AI in product**, **agile in real life**, or **engineering leadership in LATAM**.
 
