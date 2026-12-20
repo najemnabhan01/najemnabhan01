@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/najemnabhan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:najemnabhan8@icloud.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:najemn2025@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -150,13 +150,16 @@ languages:   Spanish (native) · English (fluent) · Arabic (intermediate)
 
 Always juggling a few things at once 😄 — right now:
 
+- **Software for agencies** — a native iPhone app (SwiftUI) for a US content agency: the team and its clients review and approve content with one swipe
 - **ERPs for textile companies** — inventory, orders and invoicing in one place, with AI that reconciles supplier invoices against packing lists and a WhatsApp ordering channel
-- **Software for agencies** — internal platforms to plan, track and deliver client work, so founders know where every project stands
-- **Websites & landing pages for Colombian SMBs** — built to sell, not just to look good: online bookings and B2B catalogs
-- **Local operations, integrated** — payments with Wompi & Bold, accounting sync with Siigo, WhatsApp Business, Google Calendar and Apple/Google Wallet loyalty cards
+- **E-commerce & B2B portal for an automotive distributor** — Meguiar's store with dealer pricing, Wompi payments and daily inventory sync with Siigo (100+ releases shipped)
+- **Websites for Colombian SMBs** — a car-rental site with online bookings and admin panel, a beauty-studio booking PWA, and **[XLlantas](https://xllantas.com)**, a B2B tire catalog with WhatsApp quoting
+- **[Mi Tarjetica](https://mi-tarjetica.vercel.app)** — Apple & Google Wallet loyalty cards for barbershops, spas and car washes: no app to install, the card updates itself
+
+Stack I keep coming back to: Next.js · Supabase · Vercel · SwiftUI · Wompi · Bold · Siigo · WhatsApp Business · Google APIs
 
 > *Curious to collaborate?* Open to chats about **AI in product**, **agile in real life**, or **engineering leadership in LATAM**.  
-> 📬 Reach me at **[najemnabhan8@icloud.com](mailto:najemnabhan8@icloud.com)**
+> 📬 Reach me at **[najemn2025@gmail.com](mailto:najemn2025@gmail.com)**
 
 ---
 
