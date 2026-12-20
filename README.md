@@ -148,6 +148,8 @@ languages:   Spanish (native) · English (fluent) · Arabic (intermediate)
 
 ### 🧪 What I'm building
 
+Always juggling a few things at once 😄 — right now:
+
 - **ERPs for textile companies** — inventory, orders and invoicing in one place, with AI that reconciles supplier invoices against packing lists and a WhatsApp ordering channel
 - **Software for agencies** — internal platforms to plan, track and deliver client work, so founders know where every project stands
 - **Websites & landing pages for Colombian SMBs** — built to sell, not just to look good: online bookings and B2B catalogs
