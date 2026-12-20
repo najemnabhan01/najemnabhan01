@@ -128,7 +128,6 @@ languages:   Spanish (native) · English (fluent) · Arabic (intermediate)
 
 <p align="center">
   <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
-  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
