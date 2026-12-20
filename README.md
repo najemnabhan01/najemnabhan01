@@ -34,7 +34,7 @@ languages:   Spanish (native) · English (fluent) · Arabic (intermediate)
 
 ### 🏆 Selected results
 
-- 🥇 **[Category Winner — Build with Gemini XPRIZE (Google), 2026](https://pulse2.com/polyfork-wins-500000-build-with-gemini-xprize-after-building-ai-powered-3d-model-business-in-90-days/).** Small Business Services category, USD 50K prize; Top 100 out of 26,449 teams. PM of a 4-person AI startup team.
+- 🥇 **[Category Winner — Build with Gemini XPRIZE (Google), 2026](https://www.xprize.org/news/polyfork-wins-the-build-with-gemini-xprize).** Small Business Services category, USD 50K prize; Top 100 out of 26,449 teams. PM of a 4-person AI startup team.
 - ⚙️ **82% operational digitalization in 3 months** — Odoo ERP implementation for an industrial distributor, 8 business areas delivered in Phase 1.
 - ⏱️ **Payroll processing cut from 8 hours to 5 minutes (–99%)** — automated a multi-level commission system for a US field-service company with 27 active technicians.
 - 📄 **Quote turnaround from 5–8 days to 2–3 hours (–95%)** — custom Odoo quoting engine with 100 templates and 6 quoting modalities.
