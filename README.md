@@ -17,16 +17,17 @@
 
 ### 🧭 About me
 
-I'm a **Technical Project Manager** with an **Industrial Engineering** background. I've coordinated SaaS, ERP and mobile projects for clients in the **US, Canada, Costa Rica and Colombia**, translating business requirements into clear priorities, Agile workflows and delivery plans.
+I'm a **Technical Project Manager** with an **Industrial Engineering** background. I've coordinated SaaS, ERP and mobile projects for clients in the **US, Canada, Costa Rica and Colombia**, working with distributed teams and vendors across **Mexico, China, the Philippines, India and Pakistan** — translating business requirements into clear priorities, Agile workflows and delivery plans.
 
 What sets me apart is that I understand both sides of a project: I work hands-on with developers, QA and stakeholders to simplify complex requirements, remove blockers and keep delivery moving — no hand-offs, no broken telephone.
 
 ```yaml
-role:       Technical Project Manager
-status:     Open to full-time remote roles — available immediately
-focus:      Agile delivery · ERP (Odoo) · AI & API integrations
-based_in:   Barranquilla, Colombia (UTC-5)
-languages:  Spanish (native) · English (fluent) · Arabic (intermediate)
+role:        Technical Project Manager
+status:      Open to full-time remote roles — available immediately
+focus:       Agile delivery · ERP (Odoo) · AI & API integrations
+based_in:    Barranquilla, Colombia (UTC-5)
+worked_with: 🇺🇸 🇨🇦 🇲🇽 🇨🇷 🇨🇴 🇨🇳 🇵🇭 🇮🇳 🇵🇰
+languages:   Spanish (native) · English (fluent) · Arabic (intermediate)
 ```
 
 ---
@@ -53,7 +54,7 @@ languages:  Spanish (native) · English (fluent) · Arabic (intermediate)
 - 📊 Data-driven decision making
 - 👥 Team leadership & technical communication
 - 🎯 Stakeholder alignment & roadmap ownership
-- 🌎 Multi-account delivery across LATAM & US markets
+- 🌎 Distributed teams across the Americas & Asia, 3+ time zones
 
     </td>
     <td valign="top" width="50%">
